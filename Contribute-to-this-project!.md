@@ -1,4 +1,3 @@
-```markdown
 # Contributing
 
 We welcome contributions! Here’s how:
